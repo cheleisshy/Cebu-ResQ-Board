@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cebu ResQ Board</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+<!-- HEADER -->
+<header>
+  <div class="logo">
+    <div class="logo-placeholder">📘</div>
+    <h1>Cebu ResQ Board</h1>
+  </div>
+
+  <!-- HAMBURGER MENU (for mobile) -->
+  <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <!-- NAVIGATION -->
+  <nav id="navMenu">
+    <ul>
+      <li><a href="log-in.html">Log In</a></li>
+      <li><a href="sign-up.html">Sign Up</a></li>
+    </ul>
+  </nav>
+</header>
+
+  <!-- MAIN CONTENT -->
+  <main>
+    <section class="welcome-section">
+      <h2>Welcome to Cebu ResQ Board!</h2>
+      <p class="subtitle">"The ResQ for Every Cebuano"</p>
+      <hr>
+      <p class="intro">
+        Your ResQ-ready guide to safety in Cebu City. From emergency hotlines, safety tips, and community info, 
+        we're here to help you every step of the way. Be prepared, stay safe, and spread the ResQ spirit!
+      </p>
+      <p class="extra">Every Cebuano must be ResQ-ready. Explore our tips today.</p>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>
+      Welcome to <span class="highlight">Cebu ResQ Board</span>. 
+      The ResQ for Every <span class="highlight">Cebuano</span>. 
+      <a href="#">Explore</a> | Stay prepared ☀ | Stay safe 🛡️
+    </p>
+  </footer>
+<script>
+  function toggleMenu() {
+    const navMenu = document.getElementById("navMenu");
+    const hamburger = document.getElementById("hamburger");
+    hamburger.classList.toggle("active");
+    navMenu.classList.toggle("active");
+  }
+</script>
+</body>
+</html>

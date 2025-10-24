@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Safety Tips | Cebu ResQ Board</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="logo">
+      <div class="logo-placeholder">📘</div>
+      <h1>Cebu ResQ Board</h1>
+    </div>
+  <!-- HAMBURGER MENU (for mobile) -->
+  <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+    <nav>
+      <ul>
+        <li><a href="e-hotlines.html">E-Hotlines</a></li>
+        <li><a href="safety-tips.html">Safety Tips</a></li>
+        <li><a href="safety-info.html">Safety Info</a></li>
+        <li><a>|</a></li>
+        <li><a href="log-out.html">Log Out</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main>
+    <h2>Safety Tips</h2>
+    <hr>
+
+    <div class="tips-container">
+      <!-- First Aid Tips -->
+      <div class="tips-box">
+        <div class="tips-title">FIRST AID TIPS</div>
+        <p><b>For burns:</b> Cool with running water for 10–20 minutes.<br>
+        <b>For cuts:</b> Apply pressure with clean cloth, don’t remove deeply embedded objects.<br>
+        <b>For choking:</b> Perform abdominal thrusts (Heimlich maneuver).<br>
+        <b>For fainting:</b> Lay the person down, raise legs, loosen tight clothing.<br>
+        <b>For heatstroke:</b> Move to a cool area, apply cool cloth, hydrate if conscious.<br>
+        <b>Nosebleed:</b> Sit upright, lean forward, pinch soft part of nose for 10 minutes.<br>
+        <b>Sprain/Strain:</b> Rest, Ice, Compress, Elevate (RICE method).<br>
+        <b>Eye Irritation:</b> Rinse with clean running water for 15 minutes, don't rub.<br>
+        <b>Seizures:</b> Lay person on side, clear surroundings, do not put anything in mouth.<br>
+        <b>Animal Bites:</b> Wash wound with soap and running water for 15 minutes, seek medical care immediately.<br>
+        <b>Fractures:</b> Immobilize with a splint, don’t move the injured part unnecessarily.</p>
+      </div>
+
+      <!-- Safety Reminders -->
+      <div class="tips-box">
+        <div class="tips-title">SAFETY REMINDERS</div>
+        <p><b>Fire Safety:</b> Don’t overload outlets, keep fire extinguishers accessible.<br>
+        <b>Earthquake Safety:</b> “Duck, Cover, Hold” – move to open areas after shaking stops.<br>
+        <b>Typhoon/Disaster Preparedness:</b> Keep emergency kits (flashlight, food, water, first aid).<br>
+        <b>Flood Safety:</b> Avoid walking in floodwaters (risk of leptospirosis).<br>
+        <b>Health Safety:</b> Wash hands, wear masks when sick, keep vaccines updated.<br>
+        <b>Road Safety:</b> Always wear seatbelts, helmets, avoid texting while driving.<br>
+        <b>Home Safety:</b> Install smoke alarms, keep emergency exits clear.<br>
+        <b>Workplace Safety:</b> Wear proper PPE, report unsafe conditions, follow safety protocols.<br>
+        <b>General Safety:</b> Save important contacts, keep an emergency plan.</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>
+      Welcome to <span class="highlight">Cebu ResQ Board</span>.
+      The ResQ for Every <span class="highlight">Cebuano</span>.
+      <a href="#">Explore</a> | Stay prepared ☀ | Stay safe 🛡️
+    </p>
+  </footer>
+<script>
+  const hamburger = document.querySelector('.hamburger');
+  const navMenu = document.querySelector('nav ul');
+
+  hamburger.addEventListener('click', () => {
+    hamburger.classList.toggle('active');
+    navMenu.classList.toggle('active');
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Log Out | Cebu ResQ Board</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <div class="logo-placeholder">📘</div>
+      <h1>Cebu ResQ Board</h1>
+    </div>
+
+  <!-- HAMBURGER MENU (for mobile) -->
+  <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+    <nav id="navMenu">
+      <ul>
+        <li><a href="e-hotlines.html">E-Hotlines</a></li>
+        <li><a href="safety-tips.html">Safety Tips</a></li>
+        <li><a href="safety-info.html">Safety Info</a></li>
+        <li><a>|</a></li>
+        <li><a href="log-out.html" class="active">Log Out</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main>
+    <section class="welcome-section">
+    <h2>Log Out</h2>
+    <p class="intro">Are you sure you want to log out?</p>
+    <div class="btn-container">
+      <button class="btn cancel" onclick="window.location.href='e-hotlines.html'">Cancel</button>
+      <button class="btn logout" onclick="window.location.href='logout.php'">Log Out</button>
+    </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>
+      Welcome to <span class="highlight">Cebu ResQ Board</span>. 
+      The ResQ for Every <span class="highlight">Cebuano</span>. 
+      <a href="#">Explore</a> | Stay prepared ☀ | Stay safe 🛡️
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

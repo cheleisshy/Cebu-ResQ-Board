@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Safety Info | Cebu ResQ Board</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <div class="logo-placeholder">📘</div>
+      <h1>Cebu ResQ Board</h1>
+    </div>
+  <!-- HAMBURGER MENU (for mobile) -->
+  <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+    <nav>
+      <ul>
+        <li><a href="e-hotlines.html">E-Hotlines</a></li>
+        <li><a href="safety-tips.html">Safety Tips</a></li>
+        <li><a href="safety-info.html" class="active">Safety Info</a></li>
+        <li><a>|</a></li>
+        <li><a href="log-out.html">Log Out</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2 class="page-title">Safety Info</h2>
+
+    <div class="info-grid">
+      <div class="info-box">
+        <h3 class="tab">Evacuation Centers</h3>
+        <p><b>Nearest Evacuation Centers in Cebu City:</b></p>
+        <ul>
+          <li>Cebu City Sports Center – Capitol Site</li>
+          <li>Abellana National School – Abellana</li>
+          <li>Mabolo Elementary School – Mabolo</li>
+          <li>San Nicolas Elementary School – Carlock</li>
+        </ul>
+      </div>
+
+      <div class="info-box">
+        <h3 class="tab">Brgy Health Centers</h3>
+        <p><b>Barangay Health Centers in Cebu City:</b></p>
+        <ul>
+          <li>Brgy. Banilad Health Center</li>
+          <li>Brgy. Guadalupe Health Center</li>
+          <li>Brgy. Lahug Health Center</li>
+          <li>Brgy. Basak Health Center</li>
+          <li>Brgy. Duljo Health Center</li>
+        </ul>
+      </div>
+
+      <div class="info-box">
+        <h3 class="tab">Pharmacy Chains</h3>
+        <p><b>Pharmacies in Cebu City open 24/7:</b></p>
+        <ul>
+          <li>Rose Pharmacy – Fuente & Lahug</li>
+          <li>ThreeSixty Pharmacy – JY Lahug</li>
+          <li>Summit 24 Pharmacy – Guadalupe & Nivel Hills</li>
+          <li>Watson’s – Escario Branch</li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>
+      Welcome to <span class="highlight">Cebu ResQ Board</span>. The ResQ for Every <span class="highlight">Cebuano</span>.
+      <a href="#">Explore</a> | Stay prepared ☀ | Stay safe 🛡️
+    </p>
+  </footer>
+<script>
+  const hamburger = document.querySelector('.hamburger');
+  const navMenu = document.querySelector('nav ul');
+
+  hamburger.addEventListener('click', () => {
+    hamburger.classList.toggle('active');
+    navMenu.classList.toggle('active');
+  });
+</script>
+
+</body>
+</html>

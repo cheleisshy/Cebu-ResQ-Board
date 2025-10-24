@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-Hotlines | Cebu ResQ Board</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <div class="logo-placeholder">📘</div>
+      <h1>Cebu ResQ Board</h1>
+    </div>
+  <!-- HAMBURGER MENU (for mobile) -->
+  <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+    <nav>
+      <ul>
+        <li><a href="e-hotlines.html" class="active">E-Hotlines</a></li>
+        <li><a href="safety-tips.html">Safety Tips</a></li>
+        <li><a href="safety-info.html">Safety Info</a></li>
+        <li><a>|</a></li>
+        <li><a href="log-out.html">Log Out</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2 class="page-title">Emergency Hotlines – Cebu City</h2>
+
+    <input type="text" id="searchHotline" placeholder="Search hotlines...">
+
+    <div class="hotline-grid">
+      <div class="box red">
+        <h3>🚨 Emergency Rescue & Disaster Response</h3>
+        <ul>
+          <li><b>161</b> – ERUF Hotline (Emergency Rescue Unit Foundation)</li>
+          <li>ERUF Banilad: <b>(032) 233-9300</b></li>
+          <li>ERUF Abellana Sports Complex: <b>(032) 255-7287</b></li>
+        </ul>
+      </div>
+
+      <div class="box blue">
+        <h3>👮‍♂️ Police & Law Enforcement</h3>
+        <ul>
+          <li><b>166</b> – Cebu City Police Hotline</li>
+          <li>Cebu City Police Office (CCPO): <b>(032) 231-5802</b></li>
+          <li>Waterfront Police Station: <b>(032) 254-6968</b></li>
+          <li>Fuente Osmeña Police Station: <b>(032) 256-2194 / 255-7350</b></li>
+          <li>Mobile Patrol Group: <b>(032) 233-2178</b></li>
+          <li>Theft & Robbery Section: <b>(032) 233-0202</b></li>
+          <li>SWAT Team: <b>(032) 235-9666</b></li>
+        </ul>
+      </div>
+
+      <div class="box pink">
+        <h3>GENERAL EMERGENCY HOTLINES</h3>
+        <ul>
+          <li>National Emergency - <b>911</b></li>
+          <li>Cebu City Command Center - <b>166 / 262-1424</b></li>
+          <li>ERUF Hotline - <b>161</b></li>
+          <li>Police - <b>166</b></li>
+          <li>Fire Department - <b>160</b></li>
+        </ul>
+      </div>
+
+      <div class="box yellow">
+        <h3>🚗 Traffic Management & Road Emergencies</h3>
+        <ul>
+          <li>CITOM (Cebu City Traffic Operations Management): <b>(032) 253-9211</b></li>
+        </ul>
+      </div>
+
+      <div class="box purple">
+        <h3>🩹 Philippine National Red Cross (Cebu Chapter)</h3>
+        <ul>
+          <li>Disaster Relief & Blood Services: <b>(032) 253-4611</b></li>
+        </ul>
+      </div>
+
+      <div class="box green">
+        <h3>🏥 Hospitals & Medical Centers</h3>
+        <ul>
+          <li>Chong Hua Hospital: <b>(032) 255-8000</b></li>
+          <li>Cebu Doctors' Hospital: <b>(032) 255-5555</b></li>
+          <li>Perpetual Succour Hospital: <b>(032) 233-8620</b></li>
+          <li>Velez General Hospital: <b>(032) 253-1871</b></li>
+          <li>Cebu City Medical Center: <b>(032) 255-7141</b></li>
+          <li>Vicente Sotto Memorial Medical Center: <b>(032) 255-1591</b></li>
+        </ul>
+      </div>
+
+      <div class="box orange">
+        <h3>🔥 Fire Department & Rescue Services</h3>
+        <ul>
+          <li><b>160</b> – Cebu City Fire Department Hotline</li>
+          <li>BFP (Bureau of Fire Protection) Fire Station: <b>(032) 256-0541</b></li>
+          <li>BFP (Bureau of Fire Protection) Fire Office: <b>(032) 256-0553 / 256-0544</b></li>
+          <li>Fil-Chinese Volunteer Fire Brigade: <b>(032) 254-0200 / 254-0300</b></li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>
+      Welcome to <span class="highlight">Cebu ResQ Board</span>. The ResQ for Every <span class="highlight">Cebuano</span>.
+      <a href="#">Explore</a> | Stay prepared ☀ | Stay safe 🛡️
+    </p>
+  </footer>
+<script>
+  const hamburger = document.querySelector('.hamburger');
+  const navMenu = document.querySelector('nav ul');
+
+  hamburger.addEventListener('click', () => {
+    hamburger.classList.toggle('active');
+    navMenu.classList.toggle('active');
+  });
+</script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Log In | Cebu ResQ Board</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="logo">
+      <div class="logo-placeholder">📘</div>
+      <h1>Cebu ResQ Board</h1>
+    </div>
+
+  <!-- HAMBURGER MENU (for mobile) -->
+  <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+    <nav id="navMenu">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="log-in.html">Log In</a></li>
+        <li><a href="sign-up.html">Sign Up</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main>
+        <h2>Log In &#128274;</h2>
+
+        <form action="login_action.php" method="post">
+
+        <div class="container">
+            <label for="uname"><b>Username</b></label>
+            <input type="text" placeholder="Enter Username" name="uname" required>
+
+            <label for="psw"><b>Password</b></label>
+            <input type="password" placeholder="Enter Password" name="psw" required>
+            <label>
+            <input type="checkbox" checked="checked" name="remember"> Remember me
+            </label>
+            <label>
+            <span class="psw">Forgot <a href="#">password?</a></span>
+            </label>
+            <button type="submit">Log In</button>
+            <p>Don't have an account? <a href="sign-up.html">Sign Up</a></p>
+         </div>
+        </form>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>
+      Welcome to <span class="highlight">Cebu ResQ Board</span>. 
+      The ResQ for Every <span class="highlight">Cebuano</span>. 
+      <a href="#">Explore</a> | Stay prepared ☀ | Stay safe 🛡️
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
